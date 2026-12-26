@@ -1,16 +1,43 @@
-## Hi there 👋
+# Hi, I'm Morteza 👋
 
-<!--
-**mrtzshah1/mrtzshah1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Frontend Developer | UI/UX Designer
 
-Here are some ideas to get you started:
+I'm a Computer Software student passionate about web development and user interface design.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Interested in Frontend Development
+- ⚛️ Working with React.js and JavaScript
+- 🎨 Designing user interfaces with Figma
+- 🚀 Currently learning Next.js
+- 🌱 Always learning and building new projects
+
+### 🛠️ Technologies & Tools
+
+**Frontend**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Tailwind CSS
+
+**UI/UX Design**
+- Figma
+- Wireframing
+- Prototyping
+- Responsive Design
+
+**Currently Learning**
+- Next.js
+- TypeScript
+
+### 📌 Featured Projects
+
+- **NobatYar** – UI/UX design for a medical appointment booking application.
+- **Web Development Projects** – Personal projects focused on frontend development.
+
+### 📫 Connect With Me
+
+- GitHub: [Your GitHub Profile](https://github.com/YOUR_USERNAME)
+
+---
+
+⭐ Thanks for visiting my profile!
